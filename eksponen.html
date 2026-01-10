@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Aplikasi Eksponen</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f0f8ff;
+            margin: 20px;
+        }
+        h1 {
+            color: #2c3e50;
+        }
+        .box {
+            background: white;
+            padding: 15px;
+            margin-bottom: 15px;
+            border-radius: 8px;
+            box-shadow: 0 0 5px rgba(0,0,0,0.1);
+        }
+        button {
+            padding: 8px 12px;
+            background: #3498db;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+        button:hover {
+            background: #2980b9;
+        }
+        input {
+            padding: 5px;
+        }
+    </style>
+</head>
+<body>
+
+<h1>Aplikasi Matematika - Eksponen</h1>
+
+<div class="box">
+    <h2>📘 Materi Eksponen</h2>
+    <p><b>Eksponen</b> adalah bentuk perkalian berulang dari suatu bilangan.</p>
+    <p>Contoh: <b>2³ = 2 × 2 × 2 = 8</b></p>
+
+    <h3>Sifat-sifat Eksponen:</h3>
+    <ul>
+        <li>a<sup>m</sup> × a<sup>n</sup> = a<sup>m+n</sup></li>
+        <li>a<sup>m</sup> ÷ a<sup>n</sup> = a<sup>m−n</sup></li>
+        <li>(a<sup>m</sup>)<sup>n</sup> = a<sup>m×n</sup></li>
+        <li>a<sup>0</sup> = 1</li>
+    </ul>
+</div>
+
+<div class="box">
+    <h2>✏️ Contoh Soal</h2>
+    <p>1. 3² = 3 × 3 = <b>9</b></p>
+    <p>2. 2³ × 2² = 2⁵ = <b>32</b></p>
+</div>
+
+<div class="box">
+    <h2>🧠 Latihan Soal</h2>
+    <p>Hitung nilai dari <b>2³</b></p>
+    <input type="number" id="jawaban">
+    <button onclick="cekJawaban()">Cek Jawaban</button>
+    <p id="hasil"></p>
+</div>
+
+<script>
+    function cekJawaban() {
+        let jawaban = document.getElementById("jawaban").value;
+        let hasil = document.getElementById("hasil");
+
+        if (jawaban == 8) {
+            hasil.innerHTML = "✅ Jawaban benar!";
+            hasil.style.color = "green";
+        } else {
+            hasil.innerHTML = "❌ Jawaban salah, coba lagi.";
+            hasil.style.color = "red";
+        }
+    }
+</script>
+
+</body>
+</html>
